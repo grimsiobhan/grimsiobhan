@@ -152,7 +152,7 @@ b4 flaming me for it. thx ^^!
 
   
   <details>
-    <summary>ᯠ <b>userboxes i relwate 2. user will be vewy happi if u open dis.ᐟ</b>  ᯄ꠹</summary>
+    <summary>ᯠ <b>userboxes i rel8 2. user will be vewy happi if u open dis.ᐟ</b>  ᯄ꠹</summary>
     <br>
 
 <img width="1536" height="2048" alt="download" src="https://github.com/user-attachments/assets/5d6fd1f6-ac4a-4208-ae65-27abe74d6624" />
