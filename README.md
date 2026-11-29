@@ -43,7 +43,9 @@
    
    /comshipper/whatever-the-fuck-negative-shipshipper. 
    
-   pls tell if following a supporter/shipper OF the kind listed.</b></p>
+   pls tell if following a supporter/shipper OF the kind listed. 
+   
+   EVEN WORSE if they support those bs irl.</b></p>
 
   <br>
 
