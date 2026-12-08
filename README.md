@@ -57,16 +57,16 @@
     
     >⩊<
     
-    read this README first. i block freely /srs. DNC or cover my pony. will cover you back. it isn't that hard to be creative, only green names can ask me to gift them a skin /lh.
-    idk how to code. YOULL SEE EVERYTHING ON MY STRAWPAGE ANYWAY!!!! (unfortunately im still making it) immediately gave up on making a rentry layout my lazy bum just wont work
-    use tonetags as much as possible with me. i overthink a lot..
+    about shipping discourse.
 
+    even though it's fiction, I don't like how darkshipping and comshipping romanticize or normalize toxic, abusive, or harmful dynamicsss,s,,ss,, especially when SOME younger fans are in the same spacez. For ME, shipping is supposed to be fun and comforting!!! Putting characters into abusive or taboo dynamics literally like ruins the appeal of the story and the characters I actually like. By proship, I mean uehrrmmm the 'anything goes, zero criticism' kindof thing, and by darkship/comship, I mean dynamics built around abuse, HUGE power imbalances, or taboo relationships. That's just not something I want to support or see on my timeline. get that in your cute litttle head pls,,,!!!
+    
     >⩊<
     
-    its better if you ask me in personal so we get 2 know eachother lel I DONT PLAY.......
-    CUDDLE HUGS KISSES VERYYYYYYYYYYYYYYYYYYY ENCOURAGED
-    anyway, dont b shy to snuggle and cuddle, even if im with someone you dont recognize, but you need to check their BYI first. Im all about them snuggles and i get super duper clingy, ESPECIALLY if youre one of my green names!! pls bear with me!! though, that clinginess gets to a point. 
-    if i see you drifting off to some far-off spot with someone I barely know, im just not chasing after you! I'm chill and easy to talk to, but I get shy too, and running across the map is just embarrassing for me hahahs.
+    about cuddles and snuggles and kissies on pony town.
+
+    absolutely encouraged uwahhhhhh!!!!!!! unlesssssss oure one of mi opps,,,
+    also fair warning no iwont go to you if youre far as fuck from my usual spots. i am not chasing after you
     
     >⩊<
     
