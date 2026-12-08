@@ -59,7 +59,7 @@
     
     about shipping discourse.
 
-    even though it's fiction, I don't like how darkshipping and comshipping romanticize or normalize toxic, abusive, or harmful dynamicsss,s,,ss,, especially when SOME younger fans are in the same spacez. 
+    even though it's fiction, it's still a problem for me. I don't like how darkshipping and comshipping romanticize or normalize toxic, abusive, or harmful dynamicsss,s,,ss,, especially when SOME younger fans are in the same spacez. 
     For ME, shipping is supposed to be fun and comforting!!! Putting characters into abusive or taboo dynamics literally like ruins the appeal of the story and the characters I actually like. 
     By proship, I mean uehrrmmm the 'anything goes, zero criticism' kindof thing, and by darkship/comship, I mean dynamics built around abuse, HUGE power imbalances, or taboo relationships. 
     That's just not something I want to support or see on my timeline. get that in your cute litttle head pls,,,!!!
@@ -68,23 +68,33 @@
     
     about cuddles and snuggles and kissies on pony town.
 
-    absolutely encouraged uwahhhhhh!!!!!!! unlesssssss oure one of mi opps,,,
-    also fair warning no iwont go to you if youre far as fuck from my usual spots. i am not chasing after you
+    absolutely and heavily encouraged uwahhhhhh!!!!!!! unlesssssss oure one of mi opps,,,
+    also fair warning no iwont ever go to you if youre far as fuck from my usual spots. i am not chasing after you
     
     >⩊<
     
     So don't take it the wrong way or get offended if I don't follow you to some empty spot, if there aren't enough ponies around, I get bored and I'm leaving /lh! (only exception is when im upset, which is rare)
-    one last thing. if i start cuddling you. and you leave. constantly. its kind of sad. unless you genuinely need to go. just drop a tiny explanation. even a tiny one. overthinking is a constant battle.
+    one last thing. if i start cuddling you. and you leave. constantly. its kind of sad. unless you genuinely need to go. just drop a tiny explanation. even a tiny one. having attachment-issues and overthinking is a constant battle.
     DNI: basic dni criteria,,,, Putting sum info here in the meantime while i make my stupid assh strawpage raghhh wth..?</p>
     
     >⩊<
     
+    about friends and ages.
+    
     (16+ can talk to me unless you dont act all weird and iwec)
     if you're 18+, okay, i don't mind older friends, but PLEASE, keep the tone down as much as possible! I usually log off when online spaces get too serious or corporate, I block/mute/hide freely, and I find it difficult to connect with adults in digital spaces, especially talking to them on social media. (its not your fault if you're an adult tho!) 
     UNSERIOUS!vulgarjokes are advised for close friends only! like literally super close, only ones that ive already met irl/or friends im comfortable/ and grew up with.
-    mind you, i share A LOT about myself (though it never gets that deep/instead it gets to a specific/certain point) when i find a new cool friend /srs. I might share too much, so i permanently deleted ALL my socials (old accounts/thatwould/could trigger me) to avoid being someone who 
-    i was before on the internet (cyberbullying, being rude in general/but i toned it down i soon as i realized). I did it mostly on Discord. snapchat, no no. i wouldnt want you to recommend that to me. because in that app, if you show your face to me all the time, or just sending me snaps in general, i may lose control and also gradually show my face as well.
+    mind you, i share A LOT about myself (though it never gets that deep/instead it gets to a specific/certain point) when i find a new cool friend /srs.
 
+    >⩊<
+
+    !TW about SFW agere and doing SFW agere. TW!
+
+    okay. lets get this straight b4 any of you get pissed off or weirded out,,, or go, "ahhh shiii theres an agere omg omg problematic ageplayer l0l!c0n in disguise ouhh shiii #problematicdat you need to get cancelled b4 burning you alive".
+    i do agere not to ageplay and act like a fucking baby like what you may have seen online spaces. they are 2 fucking different things.
+    SFW IN BOLD LETTERS, S.F.W, Age regression (agere) is a strictly non-sexual psychological state or coping mechanism where a person mentally reverts to a younger mindset for comfort or stress relief, 
+    whereas ageplay is a consensual adult roleplay dynamic—often rooted in k!nk or sexual power exchange—where adults consciously act out different ages.
+    SFW agere is a coping mechanism for me, guys. don't fucking playing around with it and assume you're funny while doing so
   </details>
 
 
