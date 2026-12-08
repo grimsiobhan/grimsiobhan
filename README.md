@@ -59,7 +59,10 @@
     
     about shipping discourse.
 
-    even though it's fiction, I don't like how darkshipping and comshipping romanticize or normalize toxic, abusive, or harmful dynamicsss,s,,ss,, especially when SOME younger fans are in the same spacez. For ME, shipping is supposed to be fun and comforting!!! Putting characters into abusive or taboo dynamics literally like ruins the appeal of the story and the characters I actually like. By proship, I mean uehrrmmm the 'anything goes, zero criticism' kindof thing, and by darkship/comship, I mean dynamics built around abuse, HUGE power imbalances, or taboo relationships. That's just not something I want to support or see on my timeline. get that in your cute litttle head pls,,,!!!
+    even though it's fiction, I don't like how darkshipping and comshipping romanticize or normalize toxic, abusive, or harmful dynamicsss,s,,ss,, especially when SOME younger fans are in the same spacez. 
+    For ME, shipping is supposed to be fun and comforting!!! Putting characters into abusive or taboo dynamics literally like ruins the appeal of the story and the characters I actually like. 
+    By proship, I mean uehrrmmm the 'anything goes, zero criticism' kindof thing, and by darkship/comship, I mean dynamics built around abuse, HUGE power imbalances, or taboo relationships. 
+    That's just not something I want to support or see on my timeline. get that in your cute litttle head pls,,,!!!
     
     >⩊<
     
