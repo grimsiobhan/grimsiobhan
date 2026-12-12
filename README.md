@@ -46,7 +46,7 @@
    
    pls tell if following a supporter/shipper OF the kind listed. 
    
-   EVEN WORSE if they support those bs irl.</b></p>
+   EVEN WORSE if they support those bs irl. idc if u hate me lmao </b></p>
 
   <br>
 
