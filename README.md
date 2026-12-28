@@ -5,14 +5,12 @@
 
 
 ${\text{\color{#517FAO} ⠀ISFP-A  
-        uni   //   june
-}}$
+        uni   //   june }}$
 
 ${\text{\color{#9AA0C0} she/any
 w2i     𖥻 ׁ ׅ      3, .teen        c+h heavily enc 
-
 unless im w/ my friends    ⸝⸝     very clingy
-⸝⸝         never copy}}$
+⸝⸝         never copy }}$
 
 ${\text{\color{#B9BDD6}    SFW agere
   ◡◡      basic dni       }}$
