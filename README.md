@@ -9,7 +9,7 @@ ${\text{\color{#E0BDC2} she/he
 w2i     ヾ     4teen        c+h enc
 ‿         iwcuf}}$
 
-${\text{\color{#A087A8} #   chronically ill
+${\text{\color{#A087A8}    chronically ill
 ⋈      basic dni      boygirl }}$
 
 
