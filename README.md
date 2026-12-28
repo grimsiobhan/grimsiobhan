@@ -1,61 +1,38 @@
 <div align="center">
 
-<img width="150" height="20" alt="tumblr_3af5bbeb01a66cef8a47b0df083fc010_a6bdaf88_250" src="https://github.com/user-attachments/assets/307cca7e-70bd-45c9-9283-2e45f67bd067" />
-<img width="150" height="20" alt="tumblr_81957b7bf4df9cced1c1f39438f9f7d3_1d64955c_250" src="https://github.com/user-attachments/assets/ca1bf352-7648-4ac8-9e47-f80e268bda4d" />
-<img width="150" height="20" alt="tumblr_ef2487308c3ff8ae5b2bc7fd1a4ae8e5_6a7804d7_250" src="https://github.com/user-attachments/assets/d9f38bfa-d6ba-47d8-8c60-cb76496f43f2" />
-<img width="150" height="20" alt="tumblr_5754ec4d1af7a2f622aa6bb4164a3883_6bce62de_250" src="https://github.com/user-attachments/assets/0a8efba1-07ae-48ae-9ada-5182e69d14d2" />
-<img width="150" height="20" alt="tumblr_4df7ac2b2eb67a6c428f821192690c54_143d6acd_100" src="https://github.com/user-attachments/assets/d78a137e-da64-499d-ba25-8f5b570b83a3" />
-<img width="150" height="20" alt="tumblr_0f7c0ae4cc1929683651465d6d60abe5_bee4f73a_250" src="https://github.com/user-attachments/assets/7017cd13-cbb6-4c83-80f2-19f4a61221d8" />
-<img width="150" height="20" alt="tumblr_e6dd76ef37b4298723eb7aa1da0b38e0_2595376c_250" src="https://github.com/user-attachments/assets/cff2669c-290e-430c-981c-de0c5a7cf496" />
-<img width="150" height="20" alt="tumblr_f59080882f22a8f49a7c9d6cbd2fc217_ab5ec73b_250" src="https://github.com/user-attachments/assets/9f04e403-d95e-42d7-b564-77c816adda9b" />
-<img width="150" height="20" alt="tumblr_9be3a9094c39e08b51137f5c050773c1_78f53217_250" src="https://github.com/user-attachments/assets/e63303da-8f41-4eac-9700-4e5b660b0a42" />
-<img width="150" height="20" alt="tumblr_2e4fb4a509484610a5029a46994826a7_0ef575f5_250" src="https://github.com/user-attachments/assets/420261c2-e56f-4dce-b6b9-017b2c2cb371" />
-<img width="150" height="20" alt="tumblr_6c6e9cd9bc246e5785f8fc193269e745_c82ed03c_250" src="https://github.com/user-attachments/assets/2b45892b-d71b-47ff-b731-86b0725e4113" />
-<img width="150" height="20" alt="tumblr_4a096859178686e1db0a64542e33978e_9026ef2a_250" src="https://github.com/user-attachments/assets/848cdea7-fa9a-470e-829e-1383a424669c" />
-<img width="150" height="20" alt="tumblr_97be83f803fc74a7b1f5c457a1576cfd_6740fcce_100" src="https://github.com/user-attachments/assets/d675743a-6893-46c6-8dad-2d1d1cd72d98" />
-<img width="150" height="20" alt="tumblr_da75f91fc61904139a3e88c920a748b8_32d04267_250" src="https://github.com/user-attachments/assets/62b53a6f-cb13-493d-aa73-7d0fecdbd375" />
-<img width="150" height="20" alt="tumblr_9eba16639fbb0ea4e8fd4eadc825fd76_02ccd957_250" src="https://github.com/user-attachments/assets/c1c0cc70-e4fa-41a1-af56-496efe90cafd" />
-<img width="150" height="20" alt="tumblr_ec12ef14f9b0e05db3b5c3987110c67e_773d4b96_250" src="https://github.com/user-attachments/assets/80edc374-fb89-4bd2-a6d6-19145d642b1b" />
-<img width="150" height="20" alt="tumblr_f1cacf50ec70c40a52dcc718412f5840_4957b56f_250" src="https://github.com/user-attachments/assets/84c5dcb2-be0b-4b60-a52d-d2ab123c7cd0" />
-<img width="150" height="20" alt="tumblr_0be678065eccc8182e9743fdc30fddce_0423f485_100" src="https://github.com/user-attachments/assets/9ed3148c-6691-4367-9ba6-6bffd157d7e3" />
-<img width="150" height="20" alt="tumblr_f9a52a353a883d7aedf3b4d3840b7a4b_2bc50f37_250" src="https://github.com/user-attachments/assets/3ad03f27-a912-4f54-b501-d2fb3f616baf" />
-<img width="150" height="20" alt="tumblr_6064176a45b3b6ef64446fea07872832_21bd2146_250" src="https://github.com/user-attachments/assets/5b594d5f-ddbd-45a1-9b88-b1c932e0f10c" />
 
 
 
- <img width="198" height="112" alt="tumblr_cc1d463f4fe328d587bc961965750e54_90be77ed_100" src="https://github.com/user-attachments/assets/847158dd-1c62-4136-b3a6-47757c90e29f" />
-
-<img width="100" height="60" alt="tumblr_e5f8587a0d729742323b581c95dc08c0_a7819b07_100" src="https://github.com/user-attachments/assets/1af2748d-5625-4646-8fdc-fde8b53b58bb" />
- 
-<img width="198" height="112" alt="tumblr_0cefe611d991a1c8664a22d36fd2f03b_64325d3f_250" src="https://github.com/user-attachments/assets/c51f5776-0dae-4892-b115-57ba097afd82" />
+redoing lmao
 
 
 
   
-ㅤㅤㅤㅤㅤㅤㅤ[![Typing SVG](https://readme-typing-svg.demolab.com?font=Gigi&duration=3210&pause=1000&color=F7D9E9&background=FFFFFF00&width=435&lines=Whiny+pleading+and+stupid+explanations;Desperate+begging+to+avoid+your+separation;Treat+me+like+you're+better+with+no+hesitation;No+hesitation%2C+with+no+hesitation;Kick+me+once+and+i'll+be+right+back+at+your+feet;Kick+me+again+when+i+return+you%E2%80%B2ll+have+a+treat+%3A3)](https://git.io/typing-svg)
- 
-  <!-- Main Profile Lines (Clean, Centered, and Completely Safe) -->
-  <p>⋆🐾° <b>  Jessi W . RNM fictkin!!!</b></p> 
-  <p>⋆🐾° <b>c+ h encouraged , clingy</b></p>
-  <p>⋆🐾° <b>Mostly offtab , w2i</b></p>
-  <p>⋆🐾° <b>still trying to figure out my tritype , but i' am ISFP-A</b></p>
-  <p>⋆🐾° <b>fav ship is mortycest!! specifically em x msmith
-  <p>⋆🐾° <b>no , i dont support rickorty, nor am i a darkshipper/proshipper
-   
-   /comshipper/whatever-the-fuck-negative-shipshipper. 
-   
-   pls tell if following a supporter/shipper OF the kind listed. 
-   
-   EVEN WORSE if they support those bs irl. idc if u hate me lmao </b></p>
+ㅤㅤㅤㅤㅤㅤㅤ
+[![Hits](https://hits.sh/github.com/PoobKitty.svg?label=cuties&color=ffcdf2&labelColor=a8fae6&logo=4chan)](https://hits.sh/github.com/PoobKitty/)
 
-  <br>
+
+
+
+
+
+ <br>
 
   
   <details>
-    <summary>ᯠ <b>my info. must open.ᐟ</b>  ᯄ꠹</summary>
+    <summary>ᯠ <b>OLD userboxes nd blnkies i rel8 2. user will be vewy happi if u open dis.ᐟ also yes i will compact ALL myinfo here i dont want this new git profile 2 look messy ash. </b>  ᯄ꠹</summary>
     <br>
+
     
-    >⩊<
+   all of the blinkies below and above
+are serious >< im not being an edgy asshole.
+
+
+Search up what sfw age regression is
+
+b4 flaming me for it. thx ^^!
+
+>⩊<
     
     about shipping discourse.
 
@@ -95,14 +72,8 @@
     SFW IN BOLD LETTERS, S.F.W, Age regression (agere) is a strictly non-sexual psychological state or coping mechanism where a person mentally reverts to a younger mindset for comfort or stress relief, 
     whereas ageplay is a consensual adult roleplay dynamic—often rooted in k!nk or sexual power exchange—where adults consciously act out different ages.
     SFW agere is a coping mechanism for me, guys. don't fucking playing around with it and assume you're funny while doing so
-  </details>
 
-
-
-
-
-
-
+    
 
 <img width="198" height="112" alt="tumblr_6a6f7796aa2c56dbcc81838417278bb0_0b3f6e3d_100" src="https://github.com/user-attachments/assets/8c17c7ab-bc7a-49ba-bf63-67b80b01cdb8" />
 
@@ -114,21 +85,29 @@
 
 
 
-
-
-
-[![Hits](https://hits.sh/github.com/PoobKitty.svg?label=cuties&color=ffcdf2&labelColor=a8fae6&logo=4chan)](https://hits.sh/github.com/PoobKitty/)
-
-all of the blinkies below and above
-are serious >< im not being an edgy asshole.
-
-
-Search up what sfw age regression is
-
-b4 flaming me for it. thx ^^!
-
-
-
+<img width="1536" height="2048" alt="download" src="https://github.com/user-attachments/assets/5d6fd1f6-ac4a-4208-ae65-27abe74d6624" />
+<img width="1536" height="2048" alt="download" src="https://github.com/user-attachments/assets/e965ea78-0700-4e05-8246-34fa7c4193a1" />
+<img width="1536" height="2048" alt="download" src="https://github.com/user-attachments/assets/d0f1ae67-db75-436d-9435-a15a956db587" />
+<img width="150" height="20" alt="tumblr_3af5bbeb01a66cef8a47b0df083fc010_a6bdaf88_250" src="https://github.com/user-attachments/assets/307cca7e-70bd-45c9-9283-2e45f67bd067" />
+<img width="150" height="20" alt="tumblr_81957b7bf4df9cced1c1f39438f9f7d3_1d64955c_250" src="https://github.com/user-attachments/assets/ca1bf352-7648-4ac8-9e47-f80e268bda4d" />
+<img width="150" height="20" alt="tumblr_ef2487308c3ff8ae5b2bc7fd1a4ae8e5_6a7804d7_250" src="https://github.com/user-attachments/assets/d9f38bfa-d6ba-47d8-8c60-cb76496f43f2" />
+<img width="150" height="20" alt="tumblr_5754ec4d1af7a2f622aa6bb4164a3883_6bce62de_250" src="https://github.com/user-attachments/assets/0a8efba1-07ae-48ae-9ada-5182e69d14d2" />
+<img width="150" height="20" alt="tumblr_4df7ac2b2eb67a6c428f821192690c54_143d6acd_100" src="https://github.com/user-attachments/assets/d78a137e-da64-499d-ba25-8f5b570b83a3" />
+<img width="150" height="20" alt="tumblr_0f7c0ae4cc1929683651465d6d60abe5_bee4f73a_250" src="https://github.com/user-attachments/assets/7017cd13-cbb6-4c83-80f2-19f4a61221d8" />
+<img width="150" height="20" alt="tumblr_e6dd76ef37b4298723eb7aa1da0b38e0_2595376c_250" src="https://github.com/user-attachments/assets/cff2669c-290e-430c-981c-de0c5a7cf496" />
+<img width="150" height="20" alt="tumblr_f59080882f22a8f49a7c9d6cbd2fc217_ab5ec73b_250" src="https://github.com/user-attachments/assets/9f04e403-d95e-42d7-b564-77c816adda9b" />
+<img width="150" height="20" alt="tumblr_9be3a9094c39e08b51137f5c050773c1_78f53217_250" src="https://github.com/user-attachments/assets/e63303da-8f41-4eac-9700-4e5b660b0a42" />
+<img width="150" height="20" alt="tumblr_2e4fb4a509484610a5029a46994826a7_0ef575f5_250" src="https://github.com/user-attachments/assets/420261c2-e56f-4dce-b6b9-017b2c2cb371" />
+<img width="150" height="20" alt="tumblr_6c6e9cd9bc246e5785f8fc193269e745_c82ed03c_250" src="https://github.com/user-attachments/assets/2b45892b-d71b-47ff-b731-86b0725e4113" />
+<img width="150" height="20" alt="tumblr_4a096859178686e1db0a64542e33978e_9026ef2a_250" src="https://github.com/user-attachments/assets/848cdea7-fa9a-470e-829e-1383a424669c" />
+<img width="150" height="20" alt="tumblr_97be83f803fc74a7b1f5c457a1576cfd_6740fcce_100" src="https://github.com/user-attachments/assets/d675743a-6893-46c6-8dad-2d1d1cd72d98" />
+<img width="150" height="20" alt="tumblr_da75f91fc61904139a3e88c920a748b8_32d04267_250" src="https://github.com/user-attachments/assets/62b53a6f-cb13-493d-aa73-7d0fecdbd375" />
+<img width="150" height="20" alt="tumblr_9eba16639fbb0ea4e8fd4eadc825fd76_02ccd957_250" src="https://github.com/user-attachments/assets/c1c0cc70-e4fa-41a1-af56-496efe90cafd" />
+<img width="150" height="20" alt="tumblr_ec12ef14f9b0e05db3b5c3987110c67e_773d4b96_250" src="https://github.com/user-attachments/assets/80edc374-fb89-4bd2-a6d6-19145d642b1b" />
+<img width="150" height="20" alt="tumblr_f1cacf50ec70c40a52dcc718412f5840_4957b56f_250" src="https://github.com/user-attachments/assets/84c5dcb2-be0b-4b60-a52d-d2ab123c7cd0" />
+<img width="150" height="20" alt="tumblr_0be678065eccc8182e9743fdc30fddce_0423f485_100" src="https://github.com/user-attachments/assets/9ed3148c-6691-4367-9ba6-6bffd157d7e3" />
+<img width="150" height="20" alt="tumblr_f9a52a353a883d7aedf3b4d3840b7a4b_2bc50f37_250" src="https://github.com/user-attachments/assets/3ad03f27-a912-4f54-b501-d2fb3f616baf" />
+<img width="150" height="20" alt="tumblr_6064176a45b3b6ef64446fea07872832_21bd2146_250" src="https://github.com/user-attachments/assets/5b594d5f-ddbd-45a1-9b88-b1c932e0f10c" />
 <img width="100" height="50" alt="tumblr_60d129589bdc1618075c628c6b6b690e_02dd13fa_100" src="https://github.com/user-attachments/assets/210bbc8f-e695-494b-92ba-5e5752dff9ab" />
 
 
@@ -164,16 +143,13 @@ b4 flaming me for it. thx ^^!
 <img width="150" height="20" alt="tumblr_d032ea6deeafd0f61dfedeac97d153a1_e3212f9c_250" src="https://github.com/user-attachments/assets/d2234753-8c95-40cc-a3be-9d347da77e29" /><img width="150" height="20" alt="tumblr_30ed8ca1ba2b7fd2920b11eb7aaa4588_ce540fc0_250" src="https://github.com/user-attachments/assets/3eb258ca-bedf-418a-b2d5-db87dd6d762d" />
  <img width="150" height="20" alt="tumblr_3af5bbeb01a66cef8a47b0df083fc010_a6bdaf88_250" src="https://github.com/user-attachments/assets/307cca7e-70bd-45c9-9283-2e45f67bd067" />
 
- <br>
+  <img width="198" height="112" alt="tumblr_cc1d463f4fe328d587bc961965750e54_90be77ed_100" src="https://github.com/user-attachments/assets/847158dd-1c62-4136-b3a6-47757c90e29f" />
 
-  
-  <details>
-    <summary>ᯠ <b>userboxes i rel8 2. user will be vewy happi if u open dis.ᐟ</b>  ᯄ꠹</summary>
-    <br>
+<img width="100" height="60" alt="tumblr_e5f8587a0d729742323b581c95dc08c0_a7819b07_100" src="https://github.com/user-attachments/assets/1af2748d-5625-4646-8fdc-fde8b53b58bb" />
+ 
+<img width="198" height="112" alt="tumblr_0cefe611d991a1c8664a22d36fd2f03b_64325d3f_250" src="https://github.com/user-attachments/assets/c51f5776-0dae-4892-b115-57ba097afd82" />
 
-<img width="1536" height="2048" alt="download" src="https://github.com/user-attachments/assets/5d6fd1f6-ac4a-4208-ae65-27abe74d6624" />
-<img width="1536" height="2048" alt="download" src="https://github.com/user-attachments/assets/e965ea78-0700-4e05-8246-34fa7c4193a1" />
-<img width="1536" height="2048" alt="download" src="https://github.com/user-attachments/assets/d0f1ae67-db75-436d-9435-a15a956db587" />
+
 more 2 addd!!!
 
 </div>
