@@ -1,6 +1,16 @@
 <div align="center">
 
 
+${\text{\color{#EBCDD7} sp639      6w5
+(>。 <)         nicole   ᵒᵘ   jasper
+nicknames ok}}$
+
+${\text{\color{#E0BDC2} she/he
+w2i     ヾ     4teen        c+h enc
+‿         iwcuf}}$
+
+${\text{\color{#A087A8} #   chronically ill
+⋈      basic dni      boygirl }}$
 
 
 redoing lmao
