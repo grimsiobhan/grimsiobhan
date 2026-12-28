@@ -32,8 +32,9 @@ ${\text{\color{#ADAECA}    SFW agere
     <summary>ᯠ <b>OLD userboxes nd blnkies i rel8 2. user will be vewy happi if u open dis.ᐟ also yes i will compact ALL myinfo here i dont want this new git profile 2 look messy ash. </b>  ᯄ꠹</summary>
     <br>
 
+[![Hits](https://hits.sh/github.com/PoobKitty.svg?style=plastic&label=cuties&color=2D728F&labelColor=6689A9&logo=kitty)](https://hits.sh/github.com/PoobKitty/)
     
-   all of the blinkies below and above
+   all of the blinkies below
 are serious >< im not being an edgy asshole.
 
 
@@ -91,7 +92,7 @@ b4 flaming me for it. thx ^^!
 <img width="198" height="112" alt="tumblr_a7e133b5f9c947cd7b33cab8db4c6238_476de24a_100" src="https://github.com/user-attachments/assets/77c91bc7-be7f-42c2-b9f4-67f18fbdb4b3" />
 
 
-[![Hits](https://hits.sh/github.com/PoobKitty.svg?style=plastic&color=2D728F&labelColor=6689A9&logo=kitty)](https://hits.sh/github.com/PoobKitty/)
+
 
 
 <img width="1536" height="2048" alt="download" src="https://github.com/user-attachments/assets/5d6fd1f6-ac4a-4208-ae65-27abe74d6624" />
