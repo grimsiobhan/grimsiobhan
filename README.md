@@ -1,23 +1,24 @@
 <div align="center">
 
 
-! WIP WIP WIP WIP WIP !
+${\text{\color{#2D728F} ! WIP WIP WIP WIP WIP !  }}$
 
 
-${\text{\color{#517FA0} ⠀ISFP-A  
-uni   //   june}}$
+${\text{\color{#6689A9} ISFP-A⠀ ⠀ ⠀ ⠀ ⠀uni⠀ ⠀ ⠀, ⠀ ⠀juneㅤ }}$
 
-${\text{\color{#9AA0C0} she/any
-w2i     𖥻 ׁ ׅ      3, .teen        c+h heavily enc 
-unless im w/ my friends    ⸝⸝     very clingy
-⸝⸝         never copy }}$
 
-${\text{\color{#B9BDD6}    SFW agere
-  ◡◡      basic dni       }}$
+${\text{\color{#7E92B5} she/any
+w2i⠀ ⠀ ⠀ ⠀ ⠀𖥻 ׁ ׅ⠀ ⠀ ⠀ ⠀ ⠀3, .teen⠀ ⠀ ⠀ ⠀ ⠀c+h heavily enc }}$
+
+
+${\text{\color{#969FC0} unless im w/ my friends⠀ ⠀ ⠀ ⠀ ⠀⸝⸝⠀ ⠀ ⠀ ⠀ ⠀very clingy
+⠀ ⠀ ⠀ ⠀ ⠀⸝⸝⠀ ⠀ ⠀ ⠀ ⠀never copy }}$
+
+${\text{\color{#ADAECA}    SFW agere
+  ⠀ ⠀ ⠀ ⠀ ⠀◡◡⠀ ⠀ ⠀ ⠀ ⠀basic dni       }}$
 
   
-ㅤㅤㅤㅤㅤㅤㅤ
-
+ㅤㅤㅤㅤㅤㅤ
 
 
 
