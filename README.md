@@ -5,7 +5,7 @@
 
 
 ${\text{\color{#517FA0} ⠀ISFP-A  
-        uni   //   june }}$
+uni   //   june}}$
 
 ${\text{\color{#9AA0C0} she/any
 w2i     𖥻 ׁ ׅ      3, .teen        c+h heavily enc 
