@@ -14,7 +14,7 @@ w2i     𖥻 ׁ ׅ      3, .teen        c+h heavily enc
 unless im w/ my friends    ⸝⸝     very clingy
 ⸝⸝         never copy}}$
 
-${\text{\color{#B9BDD6} #   SFW agere
+${\text{\color{#B9BDD6}    SFW agere
   ◡◡      basic dni       }}$
 
   
