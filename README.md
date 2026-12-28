@@ -11,7 +11,7 @@ ${\text{\color{#7E92B5} she/any
 w2i⠀ ⠀ ⠀ ⠀ ⠀𖥻 ׁ ׅ⠀ ⠀ ⠀ ⠀ ⠀3, .teen⠀ ⠀ ⠀ ⠀ ⠀c+h heavily enc }}$
 
 
-${\text{\color{#969FC0} unless im w/ my friends⠀ ⠀ ⠀ ⠀ ⠀⸝⸝⠀ ⠀ ⠀ ⠀ ⠀very clingy
+${\text{\color{#969FC0} unless im w/ my friends , jus ask first dunt b shy⠀ ⠀ ⠀ ⠀ ⠀⸝⸝⠀ ⠀ ⠀ ⠀ ⠀very clingy
 ⠀ ⠀ ⠀ ⠀ ⠀⸝⸝⠀ ⠀ ⠀ ⠀ ⠀never copy }}$
 
 ${\text{\color{#ADAECA}    SFW agere
