@@ -1,13 +1,25 @@
 <div align="center">
 
 
-redoing lmao
+! WIP WIP WIP WIP WIP !
 
 
+${\text{\color{#517FAO} ⠀ISFP-A  
+        uni   //   june
+}}$
+
+${\text{\color{#9AA0C0} she/any
+w2i     𖥻 ׁ ׅ      3, .teen        c+h heavily enc 
+
+unless im w/ my friends    ⸝⸝     very clingy
+⸝⸝         never copy}}$
+
+${\text{\color{#B9BDD6} #   SFW agere
+  ◡◡      basic dni       }}$
 
   
 ㅤㅤㅤㅤㅤㅤㅤ
-[![Hits](https://hits.sh/github.com/PoobKitty.svg?label=cuties&color=ffcdf2&labelColor=a8fae6&logo=4chan)](https://hits.sh/github.com/PoobKitty/)
+
 
 
 
@@ -80,7 +92,7 @@ b4 flaming me for it. thx ^^!
 <img width="198" height="112" alt="tumblr_a7e133b5f9c947cd7b33cab8db4c6238_476de24a_100" src="https://github.com/user-attachments/assets/77c91bc7-be7f-42c2-b9f4-67f18fbdb4b3" />
 
 
-
+[![Hits](https://hits.sh/github.com/PoobKitty.svg?label=cuties&color=ffcdf2&labelColor=a8fae6&logo=4chan)](https://hits.sh/github.com/PoobKitty/)
 
 
 <img width="1536" height="2048" alt="download" src="https://github.com/user-attachments/assets/5d6fd1f6-ac4a-4208-ae65-27abe74d6624" />
