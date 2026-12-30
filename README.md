@@ -50,16 +50,17 @@ b4 flaming me for it. thx ^^!
     about shipping discourse.
 
     even though it's fiction, it's still a problem for me. I don't like how darkshipping and comshipping romanticize or normalize toxic, abusive, or harmful dynamicsss,s,,ss,, especially when SOME younger fans are in the same spacez. 
-    For ME, shipping is supposed to be fun and comforting!!! Putting characters into abusive or taboo dynamics literally like ruins the appeal of the story and the characters I actually like. 
+    For ME, shipping is supposed to be fun and comforting!!! Putting characters into abusive or taboo dynamics literally like ruins the appeal of da story nd the characters I actually lyke. 
     By proship, I mean uehrrmmm the 'anything goes, zero criticism' kindof thing, and by darkship/comship, I mean dynamics built around abuse, HUGE power imbalances, or taboo relationships. 
     That's just not something I want to support or see on my timeline. get that in your cute litttle head pls,,,!!!
-    
+    (PS : if u c mi friends being friends w/ pros, it isnt my fault that they r. it isnt mi fault dat I dunno if theyre really a pro or not. im truly an anti, no I wont suddenly be a pro if one of mi friends r friends w/ a pro. im not aware every1's secret side in pony town doe(though), nd I apologize. olei? olei.)
     >⩊<
     
     about cuddles and snuggles and kissies on pony town.
 
-    absolutely and heavily encouraged uwahhhhhh!!!!!!! unlesssssss oure one of mi opps,,,
-    also fair warning no iwont ever go to you if youre far as fuck from my usual spots. i am not chasing after you
+    absolutely and heavily encouraged uwahhhhhh!!!!!!! unlesssssss oure wan(1) of mi opps,,,
+    also fair warning no iwont ever go 2 u if youre far as fuck from my usual spots. i am not chasing after you
+    me being tired also counts as wan of dees reasowns so dunt overthink it 2 mach if im suddenly not approaching u're area 2 cuddle bc i always do dat 2 mi greennames. im most likely fine, or i want 2 stay in that area until im comfortable 2 go 2 ya
     
     >⩊<
     
@@ -73,16 +74,15 @@ b4 flaming me for it. thx ^^!
     
     (16+ can talk to me unless you dont act all weird and iwec)
     if you're 18+, okay, i don't mind older friends, but PLEASE, keep the tone down as much as possible! I usually log off when online spaces get too serious or corporate, I block/mute/hide freely, and I find it difficult to connect with adults in digital spaces, especially talking to them on social media. (its not your fault if you're an adult tho!) 
-    UNSERIOUS!vulgarjokes are advised for close friends only! like literally super close, only ones that ive already met irl/or friends im comfortable/ and grew up with.
-    mind you, i share A LOT about myself (though it never gets that deep/instead it gets to a specific/certain point) when i find a new cool friend /srs.
-
+    UNSERIOUS!vulgarjokes are advised for close friends only!
+   
     >⩊<
 
     !TW about SFW agere and doing SFW agere. TW!
 
     okay. lets get this straight b4 any of you get pissed off or weirded out,,, or go, "ahhh shiii theres an agere omg omg problematic ageplayer l0l!c0n in disguise ouhh shiii #problematicdat you need to get cancelled b4 burning you alive".
     i do agere not to ageplay and act like a fucking baby like what you may have seen online spaces. they are 2 fucking different things.
-    SFW IN BOLD LETTERS, S.F.W, Age regression (agere) is a strictly non-sexual psychological state or coping mechanism where a person mentally reverts to a younger mindset for comfort or stress relief, 
+    SFW IN BOLD LETTERS, S.F.W, Age regression (agere) is a strictly non-sexual psychological state or coping mechanism where a person mentally reverts to a younger mindset 4 comfort or stress relief, 
     whereas ageplay is a consensual adult roleplay dynamic—often rooted in k!nk or sexual power exchange—where adults consciously act out different ages.
     SFW agere is a coping mechanism for me, guys. don't fucking playing around with it and assume you're funny while doing so
 
