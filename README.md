@@ -60,7 +60,8 @@ b4 flaming me for it. thx ^^!
 
     absolutely and heavily encouraged uwahhhhhh!!!!!!! unlesssssss oure wan(1) of mi opps,,,
     also fair warning no iwont ever go 2 u if youre far as fuck from my usual spots. i am not chasing after you
-    me being tired also counts as wan of dees reasowns so dunt overthink it 2 mach if im suddenly not approaching u're area 2 cuddle bc i always do dat 2 mi greennames. im most likely fine, or i want 2 stay in that area until im comfortable 2 go 2 ya
+    me being tired also counts as wan of dees reasowns so dunt overthink it 2 mach if im suddenly not approaching u're area 2 cuddle bc i always do dat 2 mi greennames. 
+    im most likely fine, or i want 2 stay in that area until im comfortable 2 go 2 ya
     
     >⩊<
     
@@ -85,6 +86,7 @@ b4 flaming me for it. thx ^^!
     SFW IN BOLD LETTERS, S.F.W, Age regression (agere) is a strictly non-sexual psychological state or coping mechanism where a person mentally reverts to a younger mindset 4 comfort or stress relief, 
     whereas ageplay is a consensual adult roleplay dynamic—often rooted in k!nk or sexual power exchange—where adults consciously act out different ages.
     SFW agere is a coping mechanism for me, guys. don't fucking playing around with it and assume you're funny while doing so
+    (just a thing i just wanted 2 share.,,.. i suck mi thmb 2 sleep 2 dis dae.,,, ehehhehehss.,, i try 2 stop dat bad habit doe.,,,,((((( is sadness) 
 
     
 
