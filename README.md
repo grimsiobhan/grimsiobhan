@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<img width="600" height="404" alt="Removal-456" src="https://github.com/user-attachments/assets/e2a8d5ca-a416-4d23-af6f-ba87ab219d4f" />
+<img width="650" height="404" alt="Removal-456" src="https://github.com/user-attachments/assets/e2a8d5ca-a416-4d23-af6f-ba87ab219d4f" />
 
 
 ${\text{\color{#2D728F} ! WIP WIP WIP WIP WIP !  }}$
