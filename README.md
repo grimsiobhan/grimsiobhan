@@ -77,7 +77,8 @@ b4 flaming me for it. thx ^^!
     about friends and ages.
     
     (16+ can talk to me unless you dont act all weird and iwec)
-    if you're 18+, okay, i don't mind older friends, but PLEASE, keep the tone down as much as possible! I usually log off when online spaces get too serious or corporate, I block/mute/hide freely, and I find it difficult to connect with adults in digital spaces, especially talking to them on social media. (its not your fault if you're an adult tho!) 
+    if you're 18+, okay, i don't mind older friends, but PLEASE, keep the tone down as much as possible! I usually log off when online spaces get too serious or corporate, 
+    I block/mute/hide freely, and I find it difficult to connect with adults in digital spaces, especially talking to them on social media. (its not your fault if you're an adult tho!) 
     UNSERIOUS!vulgarjokes are advised for close friends only!
    
     >⩊<
