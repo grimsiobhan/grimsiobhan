@@ -53,7 +53,9 @@ b4 flaming me for it. thx ^^!
     For ME, shipping is supposed to be fun and comforting!!! Putting characters into abusive or taboo dynamics literally like ruins the appeal of da story nd the characters I actually lyke. 
     By proship, I mean uehrrmmm the 'anything goes, zero criticism' kindof thing, and by darkship/comship, I mean dynamics built around abuse, HUGE power imbalances, or taboo relationships. 
     That's just not something I want to support or see on my timeline. get that in your cute litttle head pls,,,!!!
-    (PS : if u c mi friends being friends w/ pros, it isnt my fault that they r. it isnt mi fault dat I dunno if theyre really a pro or not. im truly an anti, no I wont suddenly be a pro if one of mi friends r friends w/ a pro. im not aware every1's secret side in pony town doe(though), nd I apologize. olei? olei.)
+    (PS : if u c mi friends being friends w/ pros, it isnt my fault that they r. it isnt mi fault dat I dunno if theyre really a pro or not. im truly an anti, no I wont suddenly be a pro if one of mi friends r friends w/ a pro. 
+    im not aware of every1's secret side in pony town doe(though), nd I apologize. olei? olei.)
+    
     >⩊<
     
     about cuddles and snuggles and kissies on pony town.
@@ -67,6 +69,7 @@ b4 flaming me for it. thx ^^!
     
     So don't take it the wrong way or get offended if I don't follow you to some empty spot, if there aren't enough ponies around, I get bored and I'm leaving /lh! (only exception is when im upset, which is rare)
     one last thing. if i start cuddling you. and you leave. constantly. its kind of sad. unless you genuinely need to go. just drop a tiny explanation. even a tiny one. having attachment-issues and overthinking is a constant battle.
+    
     DNI: basic dni criteria,,,, Putting sum info here in the meantime while i make my stupid assh strawpage raghhh wth..?</p>
     
     >⩊<
