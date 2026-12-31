@@ -17,7 +17,7 @@ w2i⠀ ⠀ ⠀ ⠀ ⠀𖥻 ׁ ׅ⠀ ⠀ ⠀ ⠀ ⠀3, .teen⠀ ⠀ ⠀ ⠀ ⠀c+
 ${\text{\color{#969FC0} unless im w/ my friends , jus ask first dunt b shy⠀ ⠀ ⠀ ⠀ ⠀⸝⸝⠀ ⠀ ⠀ ⠀ ⠀very clingy
 ⠀ ⠀ ⠀ ⠀ ⠀⸝⸝⠀ ⠀ ⠀ ⠀ ⠀never copy }}$
 
-${\text{\color{#ADAECA}    SFW agere
+${\text{\color{#ADAECA}    SFW agere w/ attachment-issues
   ⠀ ⠀ ⠀ ⠀ ⠀◡◡⠀ ⠀ ⠀ ⠀ ⠀basic dni       }}$
 
   
